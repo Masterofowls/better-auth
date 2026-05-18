@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1779117182526,
+      "tag": "0003_rapid_shiver_man",
+      "breakpoints": true
+    }
+  ]
+}
