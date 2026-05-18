@@ -1,3 +1,6 @@
+Working Better-Auth template with Google, Github and passkeys
+
+
 bunx auth init
 
 bun x auth@latest generate
@@ -8,4 +11,4 @@ bun x auth@latest secret
 
 npx codemod@latest @expressjs/v5-migration-recipe
 
-bunx drizzle-kit generate 
+bunx drizzle-kit generate
